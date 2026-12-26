@@ -1,8 +1,8 @@
 <!doctype html><html lang="ko"><head><meta name="google-site-verification" content="YDEO-6UjutSfIl1eGWOJPzVU-El9wTSA_BIfy9dGms4" /><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="description" content="이약뭐야 앱의 개인정보처리방침. 개인정보 처리, 보관 및 삭제 방법과 운영자 문의처를 확인할 수 있습니다."><title>이약뭐야 개인정보처리방침</title><style>
   :root{color-scheme:light;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#243b30;background:#f4f7f4;line-height:1.85}body{margin:0}main{max-width:800px;margin:auto;padding:40px 24px 72px}nav{display:flex;flex-wrap:wrap;gap:20px;border-bottom:1px solid #dce5da;padding-bottom:20px}h1{font-size:clamp(26px,5vw,36px);line-height:1.4;margin:32px 0 20px}h2{font-size:20px;margin:38px 0 14px;border-top:1px solid #dce5da;padding-top:24px}p,li{overflow-wrap:anywhere}li{margin:8px 0}ul{padding-left:24px}a{color:#205c4b;text-underline-offset:3px}.review{background:#fff4db;border:1px solid #ead098;padding:16px;border-radius:12px;font-size:14px}footer{font-size:14px;color:#5c715f;border-top:1px solid #dce5da;margin-top:40px;padding-top:20px}
   </style></head><body><main><nav aria-label="정책 문서"><strong>이약뭐야</strong><a href="index.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="sources.html">정보 출처</a></nav><h1>이약뭐야 개인정보처리방침</h1>
-<p>문서 버전: v3 · 시행일 2026-12-25</p>
-<p>이약뭐야는 알약 사진을 기기에서 분석합니다. 의약품 조회와 업데이트에 필요한 통신, 이메일 문의와 기존 정보의 처리 방법을 안내합니다.</p>
+<p>문서 버전: v4 · 1.5.6 배포일부터 적용</p>
+<p>이약뭐야는 알약 사진을 기기에서 분석합니다. 의약품 조회와 업데이트에 필요한 통신, 선택적 사진·의견 전송, 이메일 문의와 기존 정보의 처리 방법을 안내합니다.</p>
 <h2>1. 기기에서 처리하는 정보</h2>
 <ul>
 <li><strong>이용 연령</strong>  만 18세 이상만 앱을 이용할 수 있습니다. 연령 확인을 위해 생년월일이나 신분증은 수집하지 않습니다.</li>
@@ -17,12 +17,22 @@
 <p>아래 요청에는 IP 주소가 전달될 수 있습니다. 촬영 사진, 검색어, 기록과 북마크 목록은 첨부하지 않습니다.</p>
 <ul>
 <li><strong>의약품 조회</strong>  식품의약품안전처에는 이미지 주소를, 허가정보 서버에는 품목기준코드를 보냅니다. 이 정보로 조회한 약을 알 수 있습니다. 내려받은 자료는 사용 기록을 지운 후에도 기기에 남을 수 있습니다.</li>
-<li><strong>검색 자료 업데이트</strong>  자료 서버에 필요한 파일을 요청하며 Google Play 인증 정보를 이용해 설치 상태를 확인합니다.</li>
+<li><strong>검색 자료 업데이트</strong>  1.5.6부터 검색 자료는 Google Play 앱 업데이트에 포함됩니다. 이전 버전에서는 자료 서버에 파일을 요청하며 Google Play 인증 정보를 이용해 설치 상태를 확인할 수 있습니다.</li>
 <li><strong>화면 업데이트</strong>  업데이트 요청 시 Expo에 IP 주소, 운영체제, 앱 버전과 설치 식별자가 전달됩니다. 실행에 실패하면 업데이트 식별자와 오류 내용도 전송될 수 있습니다. Expo는 업데이트 배포와 설치·오류 통계 분석을 위해 요청 기록을 저장하며, 실행 오류 본문이 담긴 원본 요청 로그는 3일 후 삭제합니다. <a href="https://docs.expo.dev/eas-update/store-privacy-declarations/">Expo 업데이트 정보 처리 안내</a>에서 자세한 내용을 확인할 수 있습니다.</li>
 </ul>
-<h2>4. 이메일 문의</h2>
+<h2>4. 사진 보내기와 의견 보내기</h2>
+<p>사진과 의견은 선택 사항입니다. 보내지 않아도 앱을 이용할 수 있습니다. 일반 검색 중에는 사진을 전송하지 않습니다.</p>
+<ul>
+<li><strong>사진 보내기</strong>  AI 학습 활용에 동의한 뒤 보내기를 누르면 현재 촬영한 사진 전체(한 장 또는 두 장)와 동의 문구 버전을 보냅니다. 촬영 메타데이터를 제외하고 양면은 한 세트로 전달합니다.</li>
+<li><strong>의견 보내기</strong>  보내기를 누르면 입력한 의견만 서비스 개선을 위해 전달합니다. 개별 답변을 제공하지 않습니다. 개인정보나 복약 정보는 입력하지 마세요.</li>
+</ul>
+<p>앱은 사용자 이메일 주소, 검색 기록이나 기기 식별자를 첨부하지 않습니다. Cloudflare에서 전송과 남용 방지를 위해 IP 주소를 처리하며 중계 서버는 내용을 별도 저장하지 않습니다. 전송 제한을 위해 기기에는 기준일, 유형별 전송 횟수와 마지막 전송 시각을 저장합니다. 횟수는 한국 시간 자정에 초기화하며 앱 데이터 삭제 시 기록이 지워집니다. 서버는 전체 발송 한도 관리를 위해 최근 24시간의 발송 시도 시각을 사용자 구분 없이 보관합니다. Google Gmail을 통해 운영자 메일함으로 전달합니다. 외부 서비스의 처리 과정에서 해외 서버가 사용될 수 있습니다.</p>
+<p><strong>직접 이메일 문의</strong></p>
 <p>문의와 의견은 <a href="mailto:iyakmoya.support@gmail.com">iyakmoya.support@gmail.com</a>으로 받습니다. 이메일을 보내지 않아도 검색과 조회를 이용할 수 있습니다. 처방전, 복약 정보나 다른 사람의 개인정보는 보내지 마세요.</p>
-<h2>5. 문의 메일의 보관과 파기</h2>
+<h2>5. 보관과 파기</h2>
+<p>운영자가 접수 자료를 직접 검토합니다. 개인정보가 포함된 제보 사진이나 의견은 확인 즉시 삭제합니다. 중복 자료 등 불필요한 자료는 검토 후, 일반 의견은 개선 검토가 끝나면 지체 없이 삭제합니다.</p>
+<p>다른 정보를 이용해도 개인을 알아볼 수 없는 사진 중 학습에 적합한 사진만 선별합니다. 메일이나 접속 기록과 연결되지 않도록 별도 관리하며, 알약 인식 AI 학습·검증과 성능 개선을 위해 기간 제한 없이 보관하고 활용합니다. 구도와 배경은 유지할 수 있습니다. 검토와 선별이 끝나면 접수 메일과 임시 사본은 지체 없이 삭제합니다. 기기에서 사진을 지워도 이미 보낸 자료는 삭제되지 않습니다.</p>
+<p>삭제할 때는 받은편지함, 보낸편지함, 휴지통과 운영자가 보관한 사본까지 확인합니다. 메일 서비스 백업에는 해당 서비스의 보관 정책이 적용됩니다.</p>
 <p>직접 메일을 보내면 발신 주소, 내용과 첨부 파일이 운영자에게 전달됩니다. 앱이 사진이나 기록을 자동으로 첨부하지 않습니다.</p>
 <p>운영자는 문의 확인과 답변에 필요한 사람만 메일에 접근하도록 제한합니다. 처리가 끝나면 메일과 첨부 파일을 메일함과 휴지통에서 지체 없이 삭제합니다. 법령에 따라 보관해야 하는 정보는 해당 기간 동안 분리해 보관합니다. 메일 서비스의 백업에는 해당 서비스 정책이 적용됩니다.</p>
 <h2>6. 이전 의견 게시판 정보의 삭제</h2>
@@ -30,8 +40,8 @@
 <p>기기에 남아 있는 이전 게시판 인증 정보는 더 이상 게시판에 접근하는 데 사용할 수 없습니다. 관련 문의는 제9항의 이메일로 보내 주세요.</p>
 <h2>7. 외부 서비스</h2>
 <ul>
-<li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>는 허가정보 조회와 검색 자료 배포에 필요한 서버와 저장 공간을 제공합니다.</li>
-<li><a href="https://policies.google.com/privacy?hl=ko">Google</a>은 Google Play 업데이트와 설치 확인, 운영자의 Gmail 문의 메일함을 제공합니다. 문의 발송에는 이용자가 선택한 메일 서비스도 사용됩니다.</li>
+<li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>는 사진·의견 중계, 허가정보 조회와 이전 버전의 검색 자료 배포에 필요한 서버와 저장 공간을 제공합니다.</li>
+<li><a href="https://policies.google.com/privacy?hl=ko">Google</a>은 Google Play 업데이트와 설치 확인, 사진·의견 발송과 운영자의 Gmail 메일함을 제공합니다. 문의 발송에는 이용자가 선택한 메일 서비스도 사용됩니다.</li>
 <li><a href="https://expo.dev/privacy">Expo</a>는 화면과 기능 업데이트를 제공합니다.</li>
 </ul>
 <p>각 서비스의 정보 처리 및 보관 기준은 위 개인정보처리방침과 적용되는 계약 조건에 따릅니다.</p>
@@ -43,6 +53,7 @@
 <h2>10. 개정 이력</h2>
 <p>처리방침이 바뀌면 변경 내용과 시행일을 앱 또는 공개 정책 페이지에 안내합니다. 별도 고지나 동의가 필요한 경우 해당 절차를 진행합니다.</p>
 <ul>
+<li>v4  선택적 사진·의견 전송, AI 학습 활용과 보관·파기 기준과 검색 자료 업데이트 방식을 반영했습니다.</li>
 <li>v3(2026-12-25)  이메일 문의 방법, 게시판 정보 삭제 내역과 업데이트 정보 처리 방식을 안내했습니다.</li>
 <li>v2(2026-12-25)  게시판과 업데이트의 정보 처리 방식, 사용 기록 보관 한도와 삭제 방법을 구체화했습니다.</li>
 <li>v1(2026-10-17)  최초 작성했습니다.</li>
